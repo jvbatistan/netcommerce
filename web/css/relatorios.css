@@ -1,0 +1,131 @@
+main {
+    margin-top: -6px;
+}
+
+main section:nth-child(1) {
+    display: block;
+    padding: 10px;
+    width: 100%;
+    height: auto;
+    background: #BF1C1C;
+}
+
+main section:nth-child(1) {
+    background: #BF1C1C;
+}
+
+main section:nth-child(1) header {
+    text-align: center;
+    color: #FFFFFF;
+}
+
+main section:nth-child(2) {
+    display: block;
+    clear: both;
+    margin: 0 auto;
+    width: 100%;
+    background: #FFFFFF;
+}
+
+main section:nth-child(2) nav {
+    display: inline;
+    float: right;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-right: 10px;
+    width: auto;
+    background: #2A2D34;
+}
+
+main section:nth-child(2) nav ul li {
+    margin-bottom: 5px;
+    padding: 10px;
+}
+
+main section:nth-child(2) nav ul li:last-child {
+    margin-bottom: 0px;
+}
+
+main section:nth-child(2) nav ul li:hover {
+    background: #000000;
+}
+
+main section:nth-child(2) nav ul li a {
+    padding: 10px;
+    color: #FDE74C;
+    font-size: 18px;
+    text-decoration: none;
+}
+/*================================================================*/
+.relatorioCompras {
+    display: block;
+    width: auto;
+    padding: 10px;
+}
+
+.relatorioCompras header h3 {
+    display: block;
+    margin: 0 auto;
+    padding: 10px;
+    width: 30%;
+    color: #BF1C1C;
+    text-align: center;
+    border: #BF1C1C 1px solid;
+    border-bottom: none;
+}
+
+.relatorioCompras form > div {
+    display: block;
+    margin: 0 auto;
+    padding: 10px;
+    width: 30%;
+    border: #BF1C1C 1px solid;
+    border-top: none;
+}
+
+.relatorioCompras form > div div:first-child div {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+.relatorioCompras form > div div:last-child {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+.relatorioCompras form > div div div {
+    margin: 10px;
+}
+
+.relatorioCompras form > div div div input {
+    display: block;
+    font-size: 18px;
+    text-align: center;
+}
+
+.relatorioCompras form > div div span {
+    display: block;
+    margin-right: 5px;
+    width: 20%;
+    font-size: 18px;
+    text-align: right;
+}
+
+.relatorioCompras form > div div:last-child input[type='submit'] {
+    display: block;
+    margin: 0 auto;
+    padding: 10px;
+    width: 20%;
+    background: #BF1C1C;
+    border: none;
+    border-radius: 30px;
+    color: #FFFFFF;
+    font-size: 14px;
+}
+
+.relatorioCompras form > div div:last-child input[type='submit']:hover {
+    background: #DD0000;
+    cursor: pointer;
+}

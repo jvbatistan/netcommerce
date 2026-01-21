@@ -1,0 +1,338 @@
+.menuEstoque {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    margin-top: -6px;
+}
+
+.menuEstoque ul {
+    display: block;
+}
+
+.menuEstoque ul li {
+    display: block;
+    float: left;
+    margin-right: 5px;
+    margin-left: 5px;
+    background: #BF1C1C;
+    border: none;
+    border-radius: 30px;
+}
+
+.menuEstoque ul li a {
+    display: block;
+    padding: 10px;
+    color: #FFFFFF;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.menuEstoque ul li a:hover {
+    background: #DD0000;
+    cursor: pointer;
+}
+/* MAIN */ 
+main section:nth-child(1) {
+    display: block;
+    padding: 10px;
+    width: 100%;
+    height: auto;
+    background: #BF1C1C;
+}
+
+main section:nth-child(1) {
+    background: #BF1C1C;
+}
+
+main section:nth-child(1) header {
+    text-align: center;
+    color: #FFFFFF;
+}
+
+/* PRODUTOS */
+main section:nth-child(2) {
+    display: block;
+    margin: 0 auto;
+    padding: 10px;
+    background: #FFFFFF;
+}
+
+/* SE NAO TIVER PRODUTOS */
+main section:nth-child(2) div {
+    display: block;
+    text-align: center;
+    font-size: 22px;
+}
+
+main section:nth-child(2) div a {
+    color: #BF1C1C;
+    text-decoration: none;
+}
+
+/* SE TIVER PRODUTOS */
+main section:nth-child(2) article {
+    display: block;
+    clear: both;
+    margin: 10px auto;
+    width: 20%;
+    background: #FFFFFF;
+    border: 1px solid #BF1C1C;
+    text-align: center;
+}
+
+/* CLASSE DA IMAGEM DO PRODUTO E DA DESCRICAO */
+.articleImage {
+    display: block;
+    width: 100%;
+}
+
+.articleImage img {
+    display: block;
+    margin: 0 auto;
+    padding: 10px;
+    width: 50%;
+}
+
+.articleImage figcaption {
+    display: block;
+    padding: 10px;
+    border-top: 1px solid #BF1C1C;
+    font-size: 18px;
+}
+
+/* CLASSE OUTRAS INFORMACOES */ 
+.articleOutrasInformacoes {
+    display: block;
+    width: 100%;
+    border-top: 1px solid #BF1C1C;
+}
+
+/* CLASSE DE CATEGORIAS */ 
+.articleCategorias {
+    display: block;
+    width: 100%;
+}
+
+.articleCategorias div {
+    display: block;
+    clear: both;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 100%;
+    text-align: center;
+}
+
+.articleCategorias div span {
+    font-size: 18px;
+}
+
+.articleCategorias div:nth-child(2) {
+    border-top: 1px solid #BF1C1C;
+}
+
+/* CLASSE DE BOTOES DE ESCOLHA E QUANTIDADE RESTANT */
+.articleBotoesEscolha {
+    display: block;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-top: 1px solid #BF1C1C;
+}
+
+.articleBotoesEscolha div:nth-child(1) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.articleBotoesEscolha div:nth-child(1) div:nth-child(1) input,
+.articleBotoesEscolha div:nth-child(1) div:nth-child(3) input {
+    padding: 10px;
+    background: #FFFFFF;
+    border: none;
+    border-bottom: #FFFFFF 1px solid;
+    color: #BF1C1C;
+    font-size: 18px;
+    text-align: center;
+}
+
+.articleBotoesEscolha div:nth-child(1) div:nth-child(1) input:hover,
+.articleBotoesEscolha div:nth-child(1) div:nth-child(3) input:hover {
+    border-bottom: #CCCCCC 1px solid;
+    background: #CCCCCC;
+    cursor: pointer;
+}
+
+.articleBotoesEscolha div:nth-child(1) div:nth-child(2) input {
+    width: 50px;
+    font-size: 18px;
+    text-align: center;
+}
+
+.articleBotoesEscolha div:nth-child(2) {
+    display: block;
+    clear: both;
+}
+
+.articleBotoesEscolha div:nth-child(2) span {
+    display: block;
+    width: 100%;
+    font-size: 18px;
+}
+
+/* CLASSE DE BOTOES EDITAR/DELETAR */
+.articleBotaoAcoes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.articleBotaoAcoes div {
+    display: block;
+    float: left;
+    width: 50%;
+}
+
+.articleBotaoAcoes div a {
+    display: flex;
+    margin: 0 auto;
+    width: auto;
+    overflow: hidden;
+}
+
+.articleBotaoAcoes a img {
+    display: block;
+    padding: 10px;
+    width: 40%;
+    background: #BF1C1C;
+    border-radius: 30px;
+}
+
+.articleBotaoAcoes div:nth-child(1) a {
+    justify-content: flex-end;
+    margin-right: 5px;
+}
+
+.articleBotaoAcoes div:nth-child(2) a {
+    justify-content: flex-start;
+    margin-left: 5px;
+}
+
+.articleBotaoAcoes div a img:hover {
+    background: #DD0000;
+    cursor: pointer;
+}
+
+.formAlterarProduto {
+    display: block;
+    clear: both;
+    margin: 0 auto;
+    width: 20%;
+    height: 0px;
+    opacity: 0;
+    transition: opacity 0.5s;
+}
+
+.formAlterarProduto form section {
+    display: block;
+    clear: both;
+    margin: 0 auto;
+    padding: 10px;
+    width: 100%;
+    background: #FFFFFF;
+}
+
+.formAlterarProduto form section:nth-child(1) {
+    border: 1px solid #BF1C1C;
+    border-bottom: none;
+}
+
+.formAlterarProduto form section:nth-child(2) {
+    border: 1px solid #BF1C1C;
+    border-top: none;
+}
+
+.formAlterarProduto form section:nth-child(1) span {
+    display: block;
+    clear: both;
+    margin: 0 auto;
+    width: 100%;
+    color: #BF1C1C;
+    font-size: 18px;
+    text-align: left;
+}
+
+.formAlterarProduto form section:nth-child(1) input {
+    display: block;
+    clear: both;
+    margin: 0 auto;
+    margin-bottom: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+    width: 100%;
+    height: 30px;
+    font-size: 18px;
+    text-align: center;
+}
+
+.formAlterarProduto form section:nth-child(1) input:focus {
+    border: 2px solid;
+    border-color: #BF1C1C;
+}
+
+.formAlterarProduto form section:nth-child(2) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0px 10px 10px 10px;
+}
+
+.formAlterarProduto form section:nth-child(2) input {
+    display: block;
+    clear: both;
+    padding: 10px 20px 10px 20px;
+    background: #BF1C1C;
+    border: none;
+    border-radius: 30px;
+    color: #FFFFFF;
+    font-size: 18px;
+}
+
+.formAlterarProduto form section:nth-child(2) input:hover {
+    background: #DD0000;
+    cursor: pointer;
+}
+
+.formAlterarProduto form section:nth-child(1) div div {
+    display: flex;
+    clear: both;
+    width: 100%;
+    padding: 10px 10px 0px 10px;
+}
+
+.formAlterarProduto form section:nth-child(1) div div input {
+    display: block;
+    margin-top: 5px;
+    height: 20px;
+    width: 20%;
+}
+
+.formAlterarProduto form section:nth-child(1) div div span {
+    display: block;
+    width: 80%;
+}
+
+@media only screen and (max-width:1160px) {
+    main section:nth-child(2) article,
+    .formAlterarProduto {
+        width: 30%;
+    }
+}
+
+@media only screen and (max-width:590px) {
+    main section:nth-child(2) article,
+    .formAlterarProduto {
+        width: 60%;
+    }
+}

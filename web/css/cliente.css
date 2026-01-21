@@ -1,0 +1,42 @@
+#sectionCliente {
+    display: block;
+    float: right;
+    width: 18%;
+    background: #2A2D34;
+    color: #FFFFFF;
+    font-size: 16px;
+}
+
+#sectionCliente header {
+    line-height: 67px;
+    text-align: center;
+}
+
+#sectionCliente header h3 {
+    font-size: 18px;
+    color: #FDE74C;
+}
+
+#sectionCliente > section {
+    display: block;
+    width: auto;
+    height: auto;
+    border: 1px solid #FDE74C;
+}
+
+#sectionCliente section ul {
+    width: 100%;
+    height: auto;
+}
+
+#sectionCliente section ul li {
+    display: block;
+    clear: both;
+    margin: 0 auto;
+    padding: 15px;
+    width: 100%;
+    height: auto;
+    text-align: center;
+    overflow: hidden;
+    font-size: 16px;
+}

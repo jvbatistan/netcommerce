@@ -1,0 +1,40 @@
+main {
+    margin-top: -6px;
+}
+
+main section:nth-child(1), main section:nth-child(2) {
+    display: block;
+    padding: 10px;
+    width: 100%;
+    height: auto;
+    background: #BF1C1C;
+}
+
+main section:nth-child(1) {
+    background: #BF1C1C;
+}
+
+main section:nth-child(1) header {
+    text-align: center;
+    color: #FFFFFF;
+}
+
+/* PRODUTOS */
+main section:nth-child(2) {
+    background: #FFFFFF;
+}
+
+main section:nth-child(2) > div {
+    display: block;
+    margin: 10px auto;
+    padding: 10px 0px 10px 0px;
+    width: 20%;
+    text-align: center;
+    border: #BF1C1C 1px solid;
+    clear: both;
+}
+
+main section:nth-child(2) div article {
+    width: 100%;
+    padding: 10px;
+}

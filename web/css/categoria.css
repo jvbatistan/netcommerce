@@ -1,0 +1,349 @@
+/* MAIN */
+main {
+    margin-top: -6px;
+}
+
+main section:nth-child(1) {
+    display: block;
+    padding: 10px;
+    width: 100%;
+    height: auto;
+    background: #BF1C1C;
+}
+
+main section:nth-child(1) header {
+    text-align: center;
+    color: #FFFFFF;
+}
+
+/* PRODUTOS */
+main section:nth-child(2) {
+    display: block;
+    margin: 0 auto;
+    padding-bottom: 10px;
+    background: #FFFFFF;
+}
+
+/* SE NAO TIVER PRODUTOS */
+main section:nth-child(2) div {
+    display: block;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* SE TIVER PRODUTOS */
+main section:nth-child(2) article {
+    display: block;
+    clear: both;
+    margin: 10px auto;
+    width: 20%;
+    background: #FFFFFF;
+    border: 1px solid #BF1C1C;
+    text-align: center;
+}
+
+/* CLASSE OUTRAS INFORMACOES */ 
+.articleOutrasInformacoes {
+    display: block;
+    width: 100%;
+}
+
+/* CLASSE DE CATEGORIAS */ 
+.articleCategorias {
+    display: block;
+    width: 100%;
+    border-bottom: 1px solid #BF1C1C;
+}
+
+.articleCategorias div {
+    display: block;
+    clear: both;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 100%;
+    text-align: center;
+}
+
+.articleCategorias div span {
+    font-size: 22px;
+}
+
+.articleCategorias div:nth-child(2) {
+    border-top: 1px solid #BF1C1C;
+}
+
+/* CLASSE DE BOTAO ADICIONAR CARRINHO */
+.articleBotaoAcoes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.articleBotaoAcoes div {
+    display: block;
+    float: left;
+    width: 50%;
+}
+
+.articleBotaoAcoes div a {
+    display: flex;
+    margin: 0 auto;
+    width: auto;
+    overflow: hidden;
+}
+
+.articleBotaoAcoes a img {
+    display: block;
+    padding: 10px;
+    width: 40%;
+    background: #BF1C1C;
+    border-radius: 30px;
+}
+
+.articleBotaoAcoes div:nth-child(1) a {
+    justify-content: flex-end;
+    margin-right: 5px;
+}
+
+.articleBotaoAcoes div:nth-child(2) a {
+    justify-content: flex-start;
+    margin-left: 5px;
+}
+
+.articleBotaoAcoes div a img:hover {
+    background: #DD0000;
+    cursor: pointer;
+}
+
+.cadastrarNovaCategoria {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.cadastrarNovaCategoria ul {
+    display: block;
+}
+
+.cadastrarNovaCategoria ul li {
+    display: block;
+    float: left;
+    margin-right: 5px;
+    margin-left: 5px;
+    background: #BF1C1C;
+    border: none;
+    border-radius: 30px;
+}
+
+.cadastrarNovaCategoria ul li a {
+    display: block;
+    padding: 10px;
+    color: #FFFFFF;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.cadastrarNovaCategoria ul li a:hover {
+    background: #DD0000;
+    cursor: pointer;
+}
+
+.semCategoria {
+    width: 100%;
+    display: block;
+    clear: both;
+    padding: 10px;
+    text-align: center;
+    font-size: 24px;
+    color: #2A2D34;
+}
+
+.semCategoria a {
+    color: #BF1C1C;
+    font-size: 24px;
+}
+
+.formAtualizarCategoria {
+    display: block;
+    opacity: 0;
+    width: 0;
+    height: 0;
+    transition: all 0.5s;
+}
+
+.formAtualizarCategoria form {
+    display: block;
+    clear: both;
+    margin: 0 auto;
+    width: 20%;
+}
+
+.formAtualizarCategoria form section {
+    display: block;
+    clear: both;
+    margin: 0 auto;
+    padding: 10px;
+    width: 100%;
+    background: #FFFFFF;
+}
+
+.formAtualizarCategoria form section:nth-child(1) {
+    border: 1px solid #BF1C1C;
+    border-bottom: none;
+}
+
+.formAtualizarCategoria form section:nth-child(2) {
+    border: 1px solid #BF1C1C;
+    border-top: none;
+}
+
+.formAtualizarCategoria form section:nth-child(1) span {
+    display: block;
+    clear: both;
+    margin: 0 auto;
+    width: 100%;
+    color: #BF1C1C;
+    font-size: 18px;
+}
+
+.formAtualizarCategoria form section:nth-child(1) input {
+    display: block;
+    clear: both;
+    margin: 0 auto;
+    margin-bottom: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+    width: 100%;
+    height: 30px;
+    font-size: 18px;
+    text-align: center;
+}
+
+.formAtualizarCategoria form section:nth-child(1) input:focus {
+    border: 2px solid;
+    border-color: #BF1C1C;
+}
+
+.formAtualizarCategoria form section:nth-child(2) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.formAtualizarCategoria form section:nth-child(2) input,
+.formAtualizarCategoria form section:nth-child(2) a {
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 5px;
+    padding: 10px;
+    background: #BF1C1C;
+    border: none;
+    border-radius: 30px;
+    color: #FFFFFF;
+    font-size: 18px;
+}
+
+.formAtualizarCategoria form section:nth-child(2) a {
+    text-decoration: none;
+}
+
+.formAtualizarCategoria form section:nth-child(2) input:hover,
+.formAtualizarCategoria form section:nth-child(2) a:hover {
+    background: #DD0000;
+    cursor: pointer;
+}
+
+.formCadastroCategoria {
+    display: block;
+    opacity: 0;
+    width: 0;
+    height: 0;
+    transition: all 0.5s;
+}
+
+.formCadastroCategoria form {
+    display: block;
+    clear: both;
+    margin: 0 auto;
+    padding: 10px;
+    width: 20%;
+}
+
+.formCadastroCategoria form section {
+    display: block;
+    clear: both;
+    margin: 0 auto;
+    padding: 10px;
+    width: 100%;
+    background: #FFFFFF;
+}
+
+.formCadastroCategoria form section:nth-child(1) {
+    border: 1px solid #BF1C1C;
+    border-bottom: none;
+}
+
+.formCadastroCategoria form section:nth-child(2) {
+    border: 1px solid #BF1C1C;
+    border-top: none;
+}
+
+.formCadastroCategoria form section:nth-child(1) span {
+    display: block;
+    clear: both;
+    margin: 0 auto;
+    width: 100%;
+    color: #BF1C1C;
+    font-size: 18px;
+}
+
+.formCadastroCategoria form section:nth-child(1) input {
+    display: block;
+    clear: both;
+    margin: 0 auto;
+    margin-bottom: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+    width: 100%;
+    height: 30px;
+    font-size: 18px;
+    text-align: center;
+}
+
+.formCadastroCategoria form section:nth-child(1) input:focus {
+    border: 2px solid;
+    border-color: #BF1C1C;
+}
+
+.formCadastroCategoria form section:nth-child(2) input {
+    display: block;
+    clear: both;
+    margin: 0 auto;
+    margin-bottom: 5px;
+    padding: 10px;
+    background: #BF1C1C;
+    border: none;
+    border-radius: 30px;
+    color: #FFFFFF;
+    font-size: 18px;
+}
+
+.formCadastroCategoria form section:nth-child(2) input:hover {
+    background: #DD0000;
+    cursor: pointer;
+}
+
+@media only screen and (max-width:1160px) {
+    main section:nth-child(2) article {
+        width: 30%;
+    }
+}
+
+@media only screen and (max-width:590px) {
+    main section:nth-child(2) article {
+        width: 60%;
+    }
+}

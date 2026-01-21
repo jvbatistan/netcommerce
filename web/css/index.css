@@ -1,0 +1,176 @@
+main {
+    margin-top: -6px;
+}
+
+main section:nth-child(1), main section:nth-child(2) {
+    display: block;
+    padding: 10px;
+    width: 100%;
+    height: auto;
+    background: #BF1C1C;
+}
+
+main section:nth-child(1) {
+    background: #BF1C1C;
+}
+
+main section:nth-child(1) header {
+    text-align: center;
+    color: #FFFFFF;
+}
+
+/* PRODUTOS */
+main section:nth-child(2) {
+    background: #FFFFFF;
+}
+
+/* SE NAO TIVER PRODUTOS */
+main section:nth-child(2) > div {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* SE TIVER PRODUTOS */
+main section:nth-child(2) form {
+    display: block;
+    float: left;
+    width: 15%;
+    padding: 10px;
+}
+
+main section:nth-child(2) form article {
+    display: block;
+    width: 100%;
+    margin: 0 auto;
+    background: #FFFFFF;
+    border: 1px solid #BF1C1C;
+    text-align: center;
+}
+
+/* CLASSE DA IMAGEM DO PRODUTO E DA DESCRICAO */
+.articleImage {
+    display: block;
+    width: 100%;
+}
+
+.articleImage img {
+    display: block;
+    padding: 10px;
+    width: 100%;
+}
+
+.articleImage figcaption {
+    display: block;
+    padding: 10px;
+    border-top: 1px solid #BF1C1C;
+}
+
+/* CLASSE OUTRAS INFORMACOES */ 
+.articleOutrasInformacoes {
+    display: block;
+    width: 100%;
+    border-top: 1px solid #BF1C1C;
+}
+
+/* CLASSE DE CATEGORIAS */ 
+.articleCategorias {
+    display: block;
+    width: 100%;
+}
+
+.articleCategorias div {
+    display: block;
+    clear: both;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 100%;
+    text-align: center;
+}
+
+.articleCategorias div:nth-child(2) {
+    border-top: 1px solid #BF1C1C;
+}
+
+/* CLASSE DE BOTOES DE ESCOLHA E QUANTIDADE RESTANT */
+.articleBotoesEscolha {
+    display: block;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-top: 1px solid #BF1C1C;
+}
+
+.articleBotoesEscolha div:nth-child(1) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.articleBotoesEscolha div:nth-child(1) div:nth-child(1) input,
+.articleBotoesEscolha div:nth-child(1) div:nth-child(3) input {
+    padding: 10px;
+    background: #FFFFFF;
+    border: none;
+    border-bottom: #FFFFFF 1px solid;
+    color: #BF1C1C;
+    font-size: 18px;
+    text-align: center;
+}
+
+.articleBotoesEscolha div:nth-child(1) div:nth-child(1) input:hover,
+.articleBotoesEscolha div:nth-child(1) div:nth-child(3) input:hover {
+    border-bottom: #CCCCCC 1px solid;
+    background: #CCCCCC;
+    cursor: pointer;
+}
+
+.articleBotoesEscolha div:nth-child(1) div:nth-child(2) input {
+    width: 50px;
+    font-size: 18px;
+    text-align: center;
+}
+
+.articleBotoesEscolha div:nth-child(2) {
+    display: block;
+    clear: both;
+}
+
+.articleBotoesEscolha div:nth-child(2) span {
+    display: block;
+    width: 100%;
+}
+
+/* CLASSE DE BOTAO ADICIONAR CARRINHO */
+.articleBotaoAddCarrinho {
+    display: block;
+    clear: both;
+    width: auto;
+    padding-bottom: 10px;
+}
+
+.articleBotaoAddCarrinho input {
+    padding: 10px;
+    background: #BF1C1C;
+    border: none;
+    border-radius: 30px;
+    color: #FFFFFF;
+    font-size: 14px;
+}
+
+.articleBotaoAddCarrinho input:hover {
+    background: #DD0000;
+    cursor: pointer;
+}
+
+@media only screen and (max-width:1160px) {
+    main section:nth-child(2) article {
+        width: 30%;
+    }
+}
+
+@media only screen and (max-width:590px) {
+    main section:nth-child(2) article {
+        width: 60%;
+    }
+}

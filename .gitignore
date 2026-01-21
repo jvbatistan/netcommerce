@@ -1,0 +1,18 @@
+# IntelliJ
+.idea/
+*.iml
+
+# NetBeans
+nbproject/
+
+# Build
+out/
+target/
+*.class
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

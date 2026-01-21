@@ -1,0 +1,53 @@
+main {
+    margin-top: -6px;
+}
+
+main section:nth-child(1) {
+    display: block;
+    padding: 10px;
+    width: 100%;
+    height: auto;
+    background: #BF1C1C;
+}
+
+main section:nth-child(1) {
+    background: #BF1C1C;
+}
+
+main section:nth-child(1) header {
+    text-align: center;
+    color: #FFFFFF;
+}
+
+main section:nth-child(2) {
+    display: block;
+    clear: both;
+    margin: 0 auto;
+    width: 100%;
+    background: #FFFFFF;
+}
+
+main section:nth-child(2) > div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    padding: 10px;
+    width: 50%;
+}
+
+main section:nth-child(2) > div div {
+    display: block;
+    padding: 10px;
+    text-align: center;
+}
+
+main section:nth-child(2) > div div:nth-child(1) {
+    width: 10%;
+}
+
+main section:nth-child(2) > div div:nth-child(2),
+main section:nth-child(2) > div div:nth-child(3),
+main section:nth-child(2) > div div:nth-child(4){
+    width: 30%;
+}

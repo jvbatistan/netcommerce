@@ -1,0 +1,221 @@
+main {
+    margin-top: -6px;
+}
+
+main section:nth-child(1), main section:nth-child(2) {
+    display: block;
+    padding: 10px;
+    width: 100%;
+    height: auto;
+    background: #BF1C1C;
+}
+
+main section:nth-child(1) {
+    background: #BF1C1C;
+}
+
+main section:nth-child(1) header {
+    text-align: center;
+    color: #FFFFFF;
+}
+
+/* PRODUTOS */
+main section:nth-child(2) {
+    background: #FFFFFF;
+}
+
+main section:nth-child(2) .paineis {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main section:nth-child(2) .paineis .produtos {
+    margin-right: 5px;
+}
+
+#precoTotal {
+    margin-left: 5px;
+    padding: 10px;
+    width: 50%;
+    border: #BF1C1C 1px solid;
+}
+
+#precoTotal div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 5px;
+}
+
+#precoTotal input {
+    padding: 10px;
+    background: #BF1C1C;
+    border: none;
+    border-radius: 30px;
+    color: #FFFFFF;
+    font-size: 14px;
+}
+
+#precoTotal input:hover {
+    background: #DD0000;
+    cursor: pointer;
+}
+
+/* SE NAO TIVER PRODUTOS */
+main section:nth-child(2) div span {
+    display: block;
+    text-align: center;
+    font-size: 22px;
+}
+
+main section:nth-child(2) div span a {
+    text-decoration: none;
+    color: #BF1C1C;
+}
+
+/* SE TIVER PRODUTOS */
+main section:nth-child(2) article {
+    display: block;
+    clear: both;
+    width: 80%;
+    margin: 5px auto;
+    background: #FFFFFF;
+    border: 1px solid #BF1C1C;
+    text-align: center;
+}
+
+/* CLASSE DA IMAGEM DO PRODUTO E DA DESCRICAO */
+main section:nth-child(2) article .infoProduto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main section:nth-child(2) article .botoes {
+    display: flex;
+    align-items: center;
+    border-top: 1px solid #BF1C1C;
+}
+
+.articleImage {
+    display: block;
+    float: left;
+    width: 40%;
+    border-right: 1px solid #BF1C1C;
+    padding: 10px;
+}
+
+.articleImage img {
+    display: block;
+    width: 100%;
+}
+
+/* CLASSE OUTRAS INFORMACOES */ 
+.articleOutrasInformacoes {
+    display: block;
+    width: auto;
+    float: left;
+    padding: 10px
+}
+
+/* CLASSE DE CATEGORIAS */ 
+.articleCategorias {
+    display: block;
+    width: auto;
+}
+
+.articleCategorias div {
+    display: block;
+    clear: both;
+    padding: 10px;
+    width: auto;
+    text-align: center;
+    border-bottom: #BF1C1C 1px solid;
+}
+
+.articleCategorias div:last-child {
+    border-bottom: none;
+}
+
+/* CLASSE DE BOTOES DE ESCOLHA E QUANTIDADE RESTANTE */
+main section:nth-child(2) article .botoes .articleBotoesEscolha {
+    display: block;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 100%;
+}
+
+main section:nth-child(2) article .botoes .articleBotoesEscolha div:nth-child(1) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main section:nth-child(2) article .botoes .articleBotoesEscolha div:nth-child(1) div:nth-child(1) input,
+main section:nth-child(2) article .botoes .articleBotoesEscolha div:nth-child(1) div:nth-child(3) input {
+    padding: 10px;
+    background: #FFFFFF;
+    border: none;
+    border-bottom: #FFFFFF 1px solid;
+    color: #BF1C1C;
+    font-size: 18px;
+    text-align: center;
+}
+
+main section:nth-child(2) article .botoes .articleBotoesEscolha div:nth-child(1) div:nth-child(1) input:hover,
+main section:nth-child(2) article .botoes .articleBotoesEscolha div:nth-child(1) div:nth-child(3) input:hover {
+    border-bottom: #CCCCCC 1px solid;
+    background: #CCCCCC;
+    cursor: pointer;
+}
+
+.articleBotoesEscolha div:nth-child(1) div:nth-child(2) input {
+    width: 50px;
+    font-size: 18px;
+    text-align: center;
+}
+
+.articleBotoesEscolha div:nth-child(2) {
+    display: block;
+    clear: both;
+}
+
+.articleBotoesEscolha div:nth-child(2) span {
+    display: block;
+    width: 100%;
+}
+
+/* CLASSE DE BOTAO ADICIONAR CARRINHO */
+.articleBotaoAddCarrinho {
+    display: block;
+    float: left;
+    padding-bottom: 10px;
+    width: 100%;
+}
+
+.articleBotaoAddCarrinho a {
+    padding: 10px;
+    background: #BF1C1C;
+    border: none;
+    border-radius: 30px;
+    color: #FFFFFF;
+    font-size: 14px;
+}
+
+.articleBotaoAddCarrinho a:hover {
+    background: #DD0000;
+    cursor: pointer;
+}
+
+/*@media only screen and (max-width:1160px) {
+    main section:nth-child(2) article {
+        width: 30%;
+    }
+}
+
+@media only screen and (max-width:590px) {
+    main section:nth-child(2) article {
+        width: 60%;
+    }
+}*/
